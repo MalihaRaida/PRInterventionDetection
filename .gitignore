@@ -1,0 +1,6 @@
+__pycache__/
+data/derived/repo_info_cache.jsonl
+*.pyc
+.env
+.vscode/
+*.parquet

@@ -1,0 +1,6 @@
+
+pandas
+pyarrow
+huggingface_hub
+lingua-language-detector
+scikit-learn
