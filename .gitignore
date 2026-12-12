@@ -4,3 +4,6 @@ data/derived/repo_info_cache.jsonl
 .env
 .vscode/
 *.parquet
+data/
+.cache
+*.log
