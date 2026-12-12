@@ -1,0 +1,4 @@
+relationship,test,statistic,dof,p_value,effect_size_name,effect_size,magnitude,n,note,p_bonferroni
+Intervention vs. Outcome,Chi-square,9570.821954166211,1.0,0.0,Cramer's V,0.1767459104885272,small,306373,odds ratio=2.309,0.0
+Intervention vs. resolution time,Mann-Whitney U,13021584316.5,,0.0,Cliff's delta,0.12307974920945242,negligible,306373,"median intervention=2.70h (n=169831), no intervention=0.79h (n=136542); z=58.65",0.0
+Outcome vs. resolution time,Mann-Whitney U,5470526302.0,,0.0,Cliff's delta,-0.35762612188809306,medium,306373,"median merged=0.90h (n=233398), closed (not merged)=16.41h (n=72975); z=-146.05",0.0

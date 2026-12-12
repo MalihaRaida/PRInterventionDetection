@@ -1,0 +1,2 @@
+majority_class,train_positive_rate,val_f1,val_precision,val_recall,val_acc,val_auc,test_f1,test_precision,test_recall,test_acc,test_auc
+1,0.5380193288803891,0.6996958870943931,0.5381017257039056,1.0,0.5381017257039056,0.5,0.7004622459716032,0.5390087696954259,1.0,0.5390087696954259,0.5

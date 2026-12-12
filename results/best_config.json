@@ -1,0 +1,37 @@
+{
+  "config": {
+    "lr": 0.001,
+    "hidden": [
+      128,
+      64
+    ],
+    "head_dim": 32,
+    "dropout": 0.5,
+    "batch_size": 32,
+    "weight_decay": 0.0001,
+    "max_epochs": 100,
+    "patience": 10
+  },
+  "weights": {
+    "single_task": {
+      "intervention": 1.0,
+      "outcome": 0.0,
+      "time": 0.0
+    },
+    "mtl_outcome": {
+      "intervention": 1.0,
+      "outcome": 1.0,
+      "time": 0.0
+    },
+    "mtl_time": {
+      "intervention": 1.0,
+      "outcome": 0.0,
+      "time": 0.5
+    },
+    "full_mtl": {
+      "intervention": 1.0,
+      "outcome": 0.1,
+      "time": 0.1
+    }
+  }
+}

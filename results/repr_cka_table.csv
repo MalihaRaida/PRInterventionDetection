@@ -1,0 +1,19 @@
+Layer,Comparison,CKA
+layer1,Single-Task seed vs seed (noise floor),0.9328 ± 0.0298
+layer1,MTL-Outcome vs Single-Task,0.9373 ± 0.0105
+layer1,MTL-Time vs Single-Task,0.9255 ± 0.0127
+layer1,Full MTL vs Single-Task,0.9165 ± 0.0374
+layer1,Untrained trunk vs Single-Task,0.4796 ± 0.0345
+layer1,MTL-Outcome vs MTL-Time,0.9107 ± 0.0325
+layer1,MTL-Outcome seed vs seed,0.9313 ± 0.0259
+layer1,MTL-Time seed vs seed,0.9238 ± 0.0320
+layer1,Full MTL seed vs seed,0.9403 ± 0.0254
+layer2,Single-Task seed vs seed (noise floor),0.9625 ± 0.0171
+layer2,MTL-Outcome vs Single-Task,0.9397 ± 0.0203
+layer2,MTL-Time vs Single-Task,0.8643 ± 0.0087
+layer2,Full MTL vs Single-Task,0.9302 ± 0.0273
+layer2,Untrained trunk vs Single-Task,0.1610 ± 0.0217
+layer2,MTL-Outcome vs MTL-Time,0.8898 ± 0.0161
+layer2,MTL-Outcome seed vs seed,0.9414 ± 0.0020
+layer2,MTL-Time seed vs seed,0.9381 ± 0.0231
+layer2,Full MTL seed vs seed,0.9459 ± 0.0208
