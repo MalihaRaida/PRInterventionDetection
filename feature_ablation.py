@@ -127,7 +127,7 @@ def table() -> None:
 
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
-    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap = argparse.ArgumentParser(description="Leave-one-feature-group-out ablation.")
     ap.add_argument("stage", choices=["run", "table"])
     ap.add_argument("--model", choices=list(MODEL_LABELS), default="single_task")
     ap.add_argument("--seeds", type=int, nargs="+", default=mtl_model.SEEDS)
